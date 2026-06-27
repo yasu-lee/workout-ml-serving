@@ -1,0 +1,113 @@
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+*.egg
+develop-eggs/
+.installed.cfg
+wheels/
+share/python-wheels/
+
+# Test / coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.cache/
+
+# Type checkers / linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── ML / Data artifacts ────────────────────────────────────────────────────────
+# Keep small versioned ONNX models in `model/registry/` if needed, but ignore
+# large checkpoints and raw datasets.
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.tflite
+*.pkl
+*.joblib
+mlruns/
+wandb/
+runs/
+lightning_logs/
+data/raw/
+data/processed/
+data/external/
+model/checkpoints/
+
+# ── Secrets / env ──────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ── Docker / Postgres volumes ──────────────────────────────────────────────────
+postgres-data/
+pg_data/
+volumes/
+
+# ── Kubernetes / Helm ──────────────────────────────────────────────────────────
+*.kubeconfig
+charts/*.tgz
+
+# ── Terraform ──────────────────────────────────────────────────────────────────
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# ── Node / Frontend ────────────────────────────────────────────────────────────
+node_modules/
+.expo/
+.expo-shared/
+
+# ── OS / Editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Local scratch ──────────────────────────────────────────────────────────────
+.scratch/
+tmp/
